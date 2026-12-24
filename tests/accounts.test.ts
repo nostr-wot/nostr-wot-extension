@@ -359,7 +359,7 @@ it('recognizes registered network prefixes without calling unknown paths invalid
   for (const [path,network] of [
     ["m/44'/0'/0'/0/0",'Bitcoin'],["m/84'/0'/0'/0/0",'Bitcoin'],["m/86'/1'/0'/0/0",'Bitcoin testnet'],
     ["m/44'/60'/0'/0/0",'Ethereum'],["m/44'/501'/0'/0'",'Solana'],
-    ["m/44'/2'/0'/0/0",'Litecoin'],["m/44'/3'/0'/0/0",'Dogecoin'],["m/44'/1237'/0'/0/1",'Nostr']
+    ["m/44'/2'/0'/0/0",'Litecoin'],["m/44'/3'/0'/0/0",'Dogecoin'],["m/44'/165'/0'",'Nano'],["m/44'/1237'/0'/0/1",'Nostr']
   ]) assert.equal(identifyDerivationPath(path)?.network,network);
   assert.equal(identifyDerivationPath('m/44/60/0/0/0'),null,'unhardened coin type is not BIP44');
   assert.equal(identifyDerivationPath("m/84'/60'/0'/0/0"),null,'Bitcoin purpose must not imply Ethereum');
